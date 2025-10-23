@@ -1,4 +1,3 @@
-package Final_Folder;
 
 import java.awt.Color;
 import java.awt.Cursor;
@@ -368,7 +367,7 @@ public class Create_Account implements FocusListener,MouseListener,KeyListener,A
 				pass.setText("");
 	        	
 			}	
-				pass.setEchoChar('•');
+				pass.setEchoChar('ï¿½');
 				pass.setFont(null);
 				pass.setBorder(BorderFactory.createTitledBorder(BorderFactory.createRaisedSoftBevelBorder(), "Password", JTextField.RIGHT, JTextField.LEFT, new Font("Lucida Fax",Font.HANGING_BASELINE,12), Color.black));
 				pass.setForeground(Color.black);
@@ -381,7 +380,7 @@ public class Create_Account implements FocusListener,MouseListener,KeyListener,A
         	if(pass2.getText().equals("Re-type password")  || pass2.getText().equals("Password doesn't match")  || pass2.getText().equals("Necessary")) {
         		
         		pass2.setText("");
-        	    pass2.setEchoChar('•');
+        	    pass2.setEchoChar('ï¿½');
         	}
         	    c.setEnabled(true);
         	    
@@ -519,7 +518,7 @@ public class Create_Account implements FocusListener,MouseListener,KeyListener,A
         		c.setSelected(false);
     			pass2.setFont(null);
     			if(!pass2.getText().equals("Password doesn't match"))
-    			pass2.setEchoChar('•');
+    			pass2.setEchoChar('ï¿½');
     			else {
     				pass2.setEchoChar((char)0);
     				pass2.setFont(new Font("Lucida Fax",Font.HANGING_BASELINE,20));
@@ -687,7 +686,7 @@ public class Create_Account implements FocusListener,MouseListener,KeyListener,A
 			else{
 
 				pass2.setFont(null);
-				pass2.setEchoChar('•');
+				pass2.setEchoChar('ï¿½');
 			}
 		}
 		

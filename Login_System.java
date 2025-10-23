@@ -1,4 +1,3 @@
-package Final_Folder;
 
 import java.awt.Color;
 import java.awt.Cursor;
@@ -344,7 +343,7 @@ public class Login_System implements FocusListener,ActionListener,MouseListener{
         	passtext.setBorder(BorderFactory.createTitledBorder(BorderFactory.createLineBorder(Color.green), "Password", JTextField.TOP, JTextField.LEFT, new Font("Lucida Fax",Font.PLAIN,10), Color.green));
             if(passtext.getText().equals("Type a password !") || passtext.getText().equals("Password here ") ||passtext.getText().equals("Incorrect password ! "))
             passtext.setText("");
-            passtext.setEchoChar('•');
+            passtext.setEchoChar('ï¿½');
             passtext.setFont(null);
             
             passtext.setForeground(Color.green);
@@ -517,7 +516,7 @@ public class Login_System implements FocusListener,ActionListener,MouseListener{
 				
 			
 				passtext.setFont(null);
-				passtext.setEchoChar('•');
+				passtext.setEchoChar('ï¿½');
 			}
 			
 			if(passtext.getText().equals("Type a password !") ||passtext.getText().equals("Incorrect password ! ")) {

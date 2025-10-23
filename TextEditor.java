@@ -1,4 +1,3 @@
-package Final_Folder;
 
 import java.awt.Color;
 import java.awt.Cursor;

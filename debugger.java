@@ -1,4 +1,3 @@
-package Final_Folder;
 
 import java.io.FileInputStream;
 import java.io.IOException;
