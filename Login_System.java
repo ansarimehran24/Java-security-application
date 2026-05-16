@@ -531,13 +531,9 @@ public class Login_System implements FocusListener,ActionListener,MouseListener{
 			}
 			if(!text1.getText().equals("Username here ")) {
 				text1.setText("");
-			}
-			
-			
-		}
-		
+			}	
+		}	
 	}
-
 	@Override
 	public void mouseClicked(MouseEvent e) {
 		

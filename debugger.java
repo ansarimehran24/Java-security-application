@@ -13,7 +13,6 @@ public class debugger {
 		r=(Data)oi.readObject();
 		fi.close();
 		oi.close();
-		
 		System.out.println(r.firstName);
 		System.out.println(r.lastName);
 		System.out.println(r.userName);
@@ -22,7 +21,5 @@ public class debugger {
 		System.out.println(r.Birth);
 		System.out.println(r.Quest);
 		System.out.println(r.Ans);
-	}
-
-	
+	}	
 }
